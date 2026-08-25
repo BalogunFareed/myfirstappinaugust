@@ -8,7 +8,7 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return "Hello from my DevOps project!";
+        return "Hello from my DevOps project! (auto-triggered)";
     }
 
     @GetMapping("/health")
